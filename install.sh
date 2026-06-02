@@ -20,6 +20,9 @@ pkg install nodejs -y
 echo -e "Installing yt-dlp\n"
 pip install yt-dlp
 
+echo -e "Updating yt-dlp\n"
+pkg upgrade yt-dlp -y
+
 echo -e "Making the Youtube Directory to download the Vidoes\n"
 mkdir ~/storage/shared/Youtube
 
